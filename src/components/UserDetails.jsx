@@ -138,31 +138,6 @@ const UserDetails = () => {
                 )}
               </div>
             </div>
-            
-            {/* Address Information */}
-            <div className="md:col-span-2">
-              <h3 className="text-xl font-semibold text-gray-800 mb-4 flex items-center">
-                <svg className="w-5 h-5 text-indigo-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                </svg>
-                Address
-              </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div>
-                  <p className="text-gray-800">
-                    {[user.address_suite, user.address_street, user.address_city].filter(Boolean).join(', ') || '—'}
-                  </p>
-                  <p className="text-gray-600 mt-1">Zip: {user.address_zipcode || '—'}</p>
-                </div>
-                <div>
-                  <p className="text-gray-800">Geo Coordinates:</p>
-                  <p className="text-gray-600">
-                    {user.address_geo_lat || '—'}, {user.address_geo_lng || '—'}
-                  </p>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
